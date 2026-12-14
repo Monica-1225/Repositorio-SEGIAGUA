@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# JavaScript / Node
+node_modules/
+dist/
+build/
+
+# Secretos y credenciales
+.env
+.env.*
+*.pem
+*.key
+
+# Archivos del sistema y del editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs y temporales
+*.log
+*.tmp
+
+*.gpkg
