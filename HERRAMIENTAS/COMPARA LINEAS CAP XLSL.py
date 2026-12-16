@@ -7,7 +7,7 @@ def comparar_excel(archivo_principal, archivo_referencia, col_principal, col_ref
     df1 = pd.read_excel(r"C:\Users\monica.ramos\Desktop\DOC MONI TEMPORAL\Cuentas_lineas_captura_copia.xlsx")
     
     # 2. Extraer las series de datos de las columnas a comparar
-    # Asegúrate de limpiar espacios en blanco para evitar falsos negativos por espacios extra
+    # limpiar espacios en blanco para evitar falsos negativos por espacios extra
     lineas_1 = df1[col_principal].astype(str).str.strip()
     lineas_2 = set(df2[col_referencia].astype(str).str.strip()) # Usar un 'set' hace la búsqueda ultra rápida
     
@@ -29,7 +29,7 @@ def comparar_excel(archivo_principal, archivo_referencia, col_principal, col_ref
     return df1
 
 # --- Ejemplo de uso ---
-# Cambia los nombres d:
+# Cambia los nombres de los archivos y de las columnas según corresponda:
 # comparar_excel("archivo1.xlsx", "archivo2.xlsx", "Columna_G", "Columna_A")import pandas as pd
 
 def comparar_cuentas_captura():
